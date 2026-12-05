@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Babatunde — Founder & Product Architect at **BabsBisi Tech** 👋
 
-<!--
-**BabsBisi/BabsBisi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build universal 3D collaboration and pipeline automation tools for game studios, VFX teams, ArchViz firms, product designers, and 3D e-commerce creators.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Flagship Product: [Pinpoint 3D Review Hub](https://orbit-pin-review.lovable.app/)
+- **Phase 1 (Live & Free):** Zero-login browser-based spatial 3D review where creators drop pins directly onto 3D meshes, snap cameras to feedback notes, and track `v1 → v2 → v3` revisions.
+- **Phase 2 (Private Beta):** Cross-tool plugins connecting **Blender**, **Autodesk Maya**, and **Unreal Engine 5** with 1-click scale/pivot/naming cleanup, `UCX_` collision generation, and Studio Safe-Mode viewport hot-reload.
+
+---
+
+### 🔗 Connect & Try Pinpoint 3D
+- 🌐 **Try Pinpoint 3D Free (No Login):** https://orbit-pin-review.lovable.app/
+- 🎥 **Product Demos:** https://www.youtube.com/@BabsBisiTech
+- 💼 **LinkedIn:** https://www.linkedin.com/in/babsundftd/
+- 🐦 **X (Twitter):** https://x.com/undftdbabs
+

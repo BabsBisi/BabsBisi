@@ -12,7 +12,7 @@ I build universal 3D collaboration and pipeline automation tools for game studio
 
 ### 🔗 Connect & Try Pinpoint 3D
 - 🌐 **Try Pinpoint 3D Free (No Login):** https://orbit-pin-review.lovable.app/
-- 🎥 **Product Demos:** https://youtu.be/TJufuK233Zw
+- 🎥 **Product Demos:** https://youtube.com/@BabsBisiTech
 - 💼 **LinkedIn:** https://www.linkedin.com/in/babsundftd/
 - 🐦 **X (Twitter):** https://x.com/undftdbabs
 

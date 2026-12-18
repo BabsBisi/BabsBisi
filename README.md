@@ -1,18 +1,44 @@
-### Hi, I'm Babatunde — Founder & Product Architect at **BabsBisi Tech** 👋
+# Pinpoint 3D — Open-Source 3D Pipeline Bridges & Spatial Review Spec
 
-I build universal 3D collaboration and pipeline automation tools for game studios, VFX teams, ArchViz firms, product designers, and 3D e-commerce creators.
+**Pinpoint 3D** (by **BabsBisi Tech**) is an open-core, cross-tool, cross-engine 3D spatial review and live asset-sync pipeline connecting any 3D creation tool (**Blender, Autodesk Maya, 3ds Max, Cinema 4D, ZBrush**) directly into any real-time engine (**Unreal Engine, Unity, Godot**) and the browser.
 
----
-
-### 🚀 Flagship Product: [Pinpoint 3D Review Hub](https://orbit-pin-review.lovable.app/)
-- **Phase 1 (Live & Free):** Zero-login browser-based spatial 3D review where creators drop pins directly onto 3D meshes, snap cameras to feedback notes, and track `v1 → v2 → v3` revisions.
-- **Phase 2 (Private Beta):** Cross-tool plugins connecting **Blender**, **Autodesk Maya**, and **Unreal Engine 5** with 1-click scale/pivot/naming cleanup, `UCX_` collision generation, and Studio Safe-Mode viewport hot-reload.
+- **Live Browser 3D Spatial Review Hub:** [orbit-pin-review.lovable.app](https://lovable.app)
+- **Live Engine Hot-Reload Demo (0:24):** [Watch on YouTube](https://youtu.be)
+- **Full Platform & Spatial Review Walkthrough (1:17):** [Watch on YouTube](https://youtu.be)
 
 ---
 
-### 🔗 Connect & Try Pinpoint 3D
-- 🌐 **Try Pinpoint 3D Free (No Login):** https://orbit-pin-review.lovable.app/
-- 🎥 **Product Demos:** https://youtube.com/@BabsBisiTech
-- 💼 **LinkedIn:** https://www.linkedin.com/in/babsundftd/
-- 🐦 **X (Twitter):** https://x.com/undftdbabs
+## Repository Structure
 
+```text
+pinpoint-3d-pipeline/
+├── blender/       # Blender Python add-on: 1-click scale/pivot/naming/UCX prep & live sync sender
+├── unreal/        # Unreal Engine 5 receiver script/plugin: in-place live viewport hot-reload
+└── spec/          # Open JSON specification for surface-locked 3D spatial pins & asset metadata
+```
+
+## Core Open-Source Capabilities
+
+1. **Automated 1-Click Mesh Prep (`blender/`):**
+   - Applies scale and rotation transforms cleanly (`1.0` uniform scale).
+   - Snaps object origin pivot to **bottom-center** of the bounding box for accurate level placement.
+   - Standardizes mesh naming (`SM_` / `SK_`) and generates convex collision hulls (`UCX_`).
+2. **Live In-Place Viewport Hot-Reload (`unreal/` — Unity & Godot next):**
+   - Pushes updated assets directly into an open game engine level without breaking actor transforms or spawning duplicate assets.
+3. **Open Spatial Pin JSON Schema (`spec/`):**
+   - Engine-agnostic coordinate, surface-normal, camera-angle, and v1-to-v2 revision schema so any 3D tool or viewer can read/write spatial review notes without vendor lock-in.
+
+---
+
+## Roadmap
+
+- [x] **Phase 1:** Zero-login browser 3D spatial review hub + surface-locked pins + v1-to-v2 comparison
+- [x] **Phase 2 (Active Prototype):** Blender 1-click mesh normalization & Unreal Engine 5 live viewport hot-reload
+- [ ] **Phase 2B:** Unity (C# Editor Window) & Godot (GDScript/C# EditorPlugin) live hot-reload receivers
+- [ ] **Phase 2C:** Autodesk Maya & 3ds Max Python pipeline exporters
+
+---
+
+## License
+
+All DCC plugins, engine receiver bridges, and JSON spatial specifications in this repository are open-source under the **MIT License**.

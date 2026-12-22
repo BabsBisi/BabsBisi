@@ -44,4 +44,4 @@ Pinpoint-3D-Pipeline/
 
 ## License
 
-All DCC plugins, engine receiver bridges, and JSON spatial specifications in this repository are open-source under the **Apache 2.0 License**.
+All DCC plugins, engine receiver bridges, and JSON spatial specifications in this repository are open-source under the **Apache License 2.0**.

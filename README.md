@@ -2,10 +2,12 @@
 
 **Pinpoint 3D** (by **BabsBisi Tech**) is an open-core, cross-tool, cross-engine 3D spatial review and live asset-sync pipeline connecting any 3D creation tool (**Blender, Autodesk Maya, 3ds Max, Cinema 4D, ZBrush**) directly into any real-time engine (**Unreal Engine, Unity, Godot**) and the browser.
 
+- **Download Our Blender Add-on For Free Now:** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
 - **Live Browser 3D Spatial Review Hub:** https://orbit-pin-review.lovable.app
 - **Live Engine Hot-Reload Demo (0:24):** https://youtu.be/OMLk2HR8ulA
 - **Full Platform & Spatial Review Walkthrough (1:36):** https://youtu.be/5cH8YX5hYo8
 - **Repositories:** https://github.com/BabsBisi?tab=repositories
+- **Pinpoint 3D:** https://github.com/BabsBisi/Pinpoint-3D-Pipeline
 
 ---
 
@@ -35,7 +37,7 @@ Pinpoint-3D-Pipeline/
 ## Roadmap
 
 - [x] **Phase 1:** Zero-login browser 3D spatial review hub + surface-locked pins + v1-to-v2 comparison
-- [x] **Phase 2 (Active Prototype):** Blender 1-click mesh normalization & Unreal Engine 5 live viewport hot-reload
+- [x] **Phase 2 (Active Prototype):** Blender 1-click mesh normalization **Live Now** & Unreal Engine 5 live viewport hot-reload **Final Testing**
 - [ ] **Phase 3a:** Unity (C# Editor Window) & Godot (GDScript/C# EditorPlugin) live hot-reload receivers
 - [ ] **Phase 3b:** Autodesk Maya & 3ds Max Python pipeline exporters
 - [ ] **Phase 4:** Cinema 4D, ZBrush & open-source AI mesh/rigging integrations.

@@ -6,7 +6,6 @@
 - **Live Browser 3D Spatial Review Hub:** https://orbit-pin-review.lovable.app
 - **Live Engine Hot-Reload Demo (0:24):** https://youtu.be/OMLk2HR8ulA
 - **Full Platform & Spatial Review Walkthrough (1:36):** https://youtu.be/5cH8YX5hYo8
-- **Repositories:** https://github.com/BabsBisi?tab=repositories
 - **Pinpoint 3D:** https://github.com/BabsBisi/Pinpoint-3D-Pipeline
 
 ---

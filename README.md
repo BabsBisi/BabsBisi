@@ -23,8 +23,9 @@ pinpoint-3d-pipeline/
    - Applies scale and rotation transforms cleanly (`1.0` uniform scale).
    - Snaps object origin pivot to **bottom-center** of the bounding box for accurate level placement.
    - Standardizes mesh naming (`SM_` / `SK_`) and generates convex collision hulls (`UCX_`).
-2. **Live In-Place Viewport Hot-Reload (`unreal/` — Unity & Godot next):**
-   - Pushes updated assets directly into an open game engine level without breaking actor transforms or spawning duplicate assets.
+   - Packs PBR textures cleanly and exports UE-ready `.FBX` + JSON sync manifests (plus `.GLB` for browser review).
+2. **Live In-Place Viewport Hot-Reload and Safe Mode pull alerts + 1-Click Rollback (`unreal/` — Unity & Godot next):**
+   - Pushes updated assets directly into an open game engine level without breaking actor transforms or spawning duplicate assets with notification and option to 1-Click Rollback version
 3. **Open Spatial Pin JSON Schema (`spec/`):**
    - Engine-agnostic coordinate, surface-normal, camera-angle, and v1-to-v2 revision schema so any 3D tool or viewer can read/write spatial review notes without vendor lock-in.
 

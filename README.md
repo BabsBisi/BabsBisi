@@ -2,7 +2,7 @@
 
 **Pinpoint 3D** (by **BabsBisi Tech**) is an open-core, cross-tool, cross-engine 3D spatial review and live asset-sync pipeline connecting any 3D creation tool (**Blender, Autodesk Maya, 3ds Max, Cinema 4D, ZBrush**) directly into any real-time engine (**Unreal Engine, Unity, Godot**) and the browser.
 
-- **Download Our Blender Add-on (v0.3.3) For Free Now:** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
+- **Download Pinpoint 3D Blender Add-on (v0.3.3) — Free (Windows, macOS & Linux · Blender 3.6+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
 - **Live Browser 3D Spatial Review Hub:** https://orbit-pin-review.lovable.app
 - **Live Engine Hot-Reload Demo (0:24):** https://youtu.be/OMLk2HR8ulA
 - **Full Platform & Spatial Review Walkthrough (1:36):** https://youtu.be/5cH8YX5hYo8

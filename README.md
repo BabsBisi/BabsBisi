@@ -20,8 +20,6 @@ Pinpoint-3D-Pipeline/
 └── spec/      # Open JSON specification for surface-locked 3D spatial pins & sync manifests
 ```
 
-```
-
 ## Core Open-Source Capabilities
 
 1. **Automated 1-Click Mesh Prep (`blender/`):**

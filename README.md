@@ -12,7 +12,7 @@
 ## Repository Structure
 
 ```text
-pinpoint-3d-pipeline/
+Pinpoint-3D-pipeline/
 ├── blender/       # Blender Python add-on: 1-click scale/pivot/naming/UCX prep & live sync sender
 ├── unreal/        # Unreal Engine 5 receiver script/plugin: in-place live viewport hot-reload
 └── spec/          # Open JSON specification for surface-locked 3D spatial pins & asset metadata

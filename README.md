@@ -38,6 +38,7 @@ Pinpoint-3D-pipeline/
 - [x] **Phase 2 (Active Prototype):** Blender 1-click mesh normalization & Unreal Engine 5 live viewport hot-reload
 - [ ] **Phase 3a:** Unity (C# Editor Window) & Godot (GDScript/C# EditorPlugin) live hot-reload receivers
 - [ ] **Phase 3b:** Autodesk Maya & 3ds Max Python pipeline exporters
+- [ ] **Phase 4:** Full Scale expnasion (AI)
 
 ---
 

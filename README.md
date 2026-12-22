@@ -4,7 +4,7 @@
 
 - **Live Browser 3D Spatial Review Hub:** [orbit-pin-review.lovable.app](https://lovable.app)
 - **Live Engine Hot-Reload Demo (0:24):** https://youtu.be/OMLk2HR8ulA
-- **Full Platform & Spatial Review Walkthrough (1:17):** https://youtu.be/5cH8YX5hYo8
+- **Full Platform & Spatial Review Walkthrough (1:36):** https://youtu.be/5cH8YX5hYo8
 
 ---
 

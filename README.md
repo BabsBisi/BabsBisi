@@ -34,11 +34,11 @@ pinpoint-3d-pipeline/
 
 - [x] **Phase 1:** Zero-login browser 3D spatial review hub + surface-locked pins + v1-to-v2 comparison
 - [x] **Phase 2 (Active Prototype):** Blender 1-click mesh normalization & Unreal Engine 5 live viewport hot-reload
-- [ ] **Phase 2B:** Unity (C# Editor Window) & Godot (GDScript/C# EditorPlugin) live hot-reload receivers
-- [ ] **Phase 2C:** Autodesk Maya & 3ds Max Python pipeline exporters
+- [ ] **Phase 3a:** Unity (C# Editor Window) & Godot (GDScript/C# EditorPlugin) live hot-reload receivers
+- [ ] **Phase 3b:** Autodesk Maya & 3ds Max Python pipeline exporters
 
 ---
 
 ## License
 
-All DCC plugins, engine receiver bridges, and JSON spatial specifications in this repository are open-source under the **MIT License**.
+All DCC plugins, engine receiver bridges, and JSON spatial specifications in this repository are open-source under the **Apache 2.0 License**.

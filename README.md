@@ -1,12 +1,12 @@
-# Pinpoint 3D — Open-Source 3D Pipeline Bridges & Spatial Review Spec
+# Pinpoint 3D — 1-Click Blender-to-Unreal Pipeline & 3D Spatial Review
 
-**Pinpoint 3D** (by **BabsBisi Tech**) is an open-core, cross-tool, cross-engine 3D spatial review and live asset-sync pipeline connecting any 3D creation tool (**Blender, Autodesk Maya, 3ds Max, Cinema 4D, ZBrush**) directly into any real-time engine (**Unreal Engine, Unity, Godot**) and the browser.
+Pinpoint 3D (by BabsBisi Tech) eliminates manual export cleanup and scattered feedback loops. Prep meshes in Blender, hot-reload assets directly into Unreal Engine 5, and collect surface-locked 3D review notes in the browser—built on an open-core JSON specification ready to expand across engines and DCCs.
 
-- **Download Pinpoint 3D for Blender (v0.3.3) — Free (Windows, macOS & Linux · Blender 3.6+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
-- **Live Browser 3D Spatial Review Hub:** https://orbit-pin-review.lovable.app
-- **Live Engine Hot-Reload Demo (0:24):** https://youtu.be/OMLk2HR8ulA
-- **Full Platform & Spatial Review Walkthrough (1:36):** https://youtu.be/5cH8YX5hYo8
-- **Pinpoint 3D:** https://github.com/BabsBisi/Pinpoint-3D-Pipeline
+• **Live Browser 3D Spatial Review Hub:** (https://orbit-pin-review.lovable.app)
+• **Blender Add-on (v0.3.3): Download for Windows, macOS & Linux (Blender 3.6+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
+• **Live Engine Hot-Reload Demo (0:24):** Watch the Blender-to-UE5 sync in action  https://youtu.be/OMLk2HR8ulA
+• **Full Walkthrough (1:36):** See spatial pins and v1-to-v2 revision comparisons https://youtu.be/5cH8YX5hYo8
+• **Core Repository:** View the source code and open JSON spec https://github.com/BabsBisi/Pinpoint-3D-Pipeline
 
 ---
 

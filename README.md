@@ -3,9 +3,13 @@
 Pinpoint 3D (by BabsBisi Tech) eliminates manual export cleanup and scattered feedback loops. Prep meshes in Blender, hot-reload assets directly into Unreal Engine 5, and collect surface-locked 3D review notes in the browser—built on an open-core JSON specification ready to expand across engines and DCCs.
 
 • **Live Browser 3D Spatial Review Hub:** (https://orbit-pin-review.lovable.app)
+
 • **Blender Add-on (v0.3.3): Download for Windows, macOS & Linux (Blender 3.6+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
+
 • **Live Engine Hot-Reload Demo (0:24):** Watch the Blender-to-UE5 sync in action  https://youtu.be/OMLk2HR8ulA
+
 • **Full Walkthrough (1:36):** See spatial pins and v1-to-v2 revision comparisons https://youtu.be/5cH8YX5hYo8
+
 • **Core Repository:** View the source code and open JSON spec https://github.com/BabsBisi/Pinpoint-3D-Pipeline
 
 ---

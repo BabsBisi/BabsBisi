@@ -37,9 +37,8 @@ Pinpoint-3D-Pipeline/
 
 - [x] **Phase 1:** Zero-login browser 3D spatial review hub + surface-locked pins + v1-to-v2 comparison
 - [x] **Phase 2a (Active Prototype):** Blender 1-click mesh normalization **Live Now** & Unreal Engine 5 live viewport hot-reload **Final Testing**
-- [ ] **Phase 2b:** Unity (C# Editor Window) & Godot (GDScript/C# EditorPlugin) live hot-reload receivers
-- [ ] **Phase 2c:** Autodesk Maya & 3ds Max Python pipeline exporters
-- [ ] **Phase 3:** Cinema 4D, ZBrush & open-source AI mesh/rigging integrations.
+- [ ] **Phase 2b:** Building the next DCC/Engine add-ons based on user demands and request.
+- [ ] **Phase 3:** Open-source AI mesh/rigging integrations.
 
 ---
 

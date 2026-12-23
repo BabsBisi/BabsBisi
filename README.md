@@ -40,8 +40,8 @@ Pinpoint-3D-Pipeline/
 ## Roadmap
 
 - [x] **Phase 1:** Zero-login browser 3D spatial review hub + surface-locked pins + v1-to-v2 comparison
-- [x] **Phase 2a (Active Prototype):** Blender 1-click mesh normalization **Live Now** & Unreal Engine 5 live viewport hot-reload **Final Testing**
-- [ ] **Phase 2b:** Building the next DCC/Engine add-ons based on user demands via requesting studio beta at https://orbit-pin-review.lovable.app/
+- [x] **Phase 2a (Active Prototype):** Blender 1-click mesh normalization **(Live Now)** & Unreal Engine 5 live viewport hot-reload **(Final Testing)**
+- [ ] **Phase 2b:** Building the next DCC/Engine add-ons based on user demands via requesting studio beta access at https://orbit-pin-review.lovable.app/
 - [ ] **Phase 3:** Open-source AI mesh/rigging integrations.
 
 ---

@@ -42,8 +42,8 @@ Pinpoint-3D-Pipeline/
 ## Roadmap
 
 - [x] **Phase 1:** Zero-login browser 3D spatial review hub + surface-locked pins + v1-to-v2 comparison.
-- [x] **Phase 2a (Active Prototype):** Blender 1-click mesh normalization & Unreal Engine 5 live viewport hot-reload **(Live Now)**.
-- [ ] **Phase 3:** Cross-DCC & All-in-One AI Suite. Expanding to Unity, Godot, Maya, 3ds Max, ZBrush, and Cinema 4D alongside built-in AI Auto-Retopo, Auto-Rigging, Auto-UV Unwrapping, and Mocap Cleanup under one affordable plan. based on user demands via requesting studio beta access at https://orbit-pin-review.lovable.app/
+- [x] **Phase 2 (Active Prototype):** Blender 1-click mesh normalization & Unreal Engine 5 live viewport hot-reload **(Live Now)**.
+- [ ] **Phase 3:** Cross-DCC & All-in-One AI Suite. Expanding to Unity, Godot, Maya, 3ds Max, ZBrush, and Cinema 4D alongside built-in AI Auto-Retopo, Auto-Rigging, Auto-UV Unwrapping, and Mocap Cleanup under one affordable plan based on user demands via requesting studio beta access at https://orbit-pin-review.lovable.app/
 
 ---
 

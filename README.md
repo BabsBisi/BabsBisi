@@ -6,7 +6,7 @@ Pinpoint 3D (by BabsBisi Tech) eliminates manual export cleanup and scattered fe
 
 •**Blender Add-on (v0.3.3): Download for Windows, macOS & Linux (Blender 3.6+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.3.3/Pinpoint3D_addon.py
 
-•**Pinpoint 3D for Unreal Engine (v0.2.0): Download for Windows, macOS & Linux (Unreal Engine 5+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.2.0/Pinpoint3D_UE.zip
+•**Pinpoint 3D for Unreal Engine (v0.2.0): Download for Windows, macOS & Linux (Unreal Engine 5.2 - 5.5+):** https://github.com/BabsBisi/Pinpoint-3D-Pipeline/releases/download/v0.2.0/Pinpoint3D_UE.zip
 
 •**Live Engine Hot-Reload Demo (0:24):** Watch the Blender-to-UE5 sync in action.  https://youtu.be/OMLk2HR8ulA
 
